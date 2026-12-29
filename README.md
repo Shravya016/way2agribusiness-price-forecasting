@@ -1,4 +1,4 @@
-# Way2Agribusiness — Monthly Price Forecasting (Django, FastAPI & AI-ML)
+# Way2Agribusiness - Monthly Price Forecasting (Django, FastAPI & AI-ML)
 
 Time-series forecasting solution for predicting average monthly agricultural commodity prices over a **12-month horizon (`Oct 2025 – Sep 2026`)**, paired with a full production deployment, real-time API integration (Django + FastAPI), frontend consumption (Next.js + React Native), and MLOps monitoring blueprint.
 
